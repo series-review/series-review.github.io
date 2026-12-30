@@ -1,0 +1,6 @@
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: *
+Allow: /
+Sitemap: https://series-review.github.io/sitemap.xml
